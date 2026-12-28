@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": "resume-json-v2",
-    "lastUpdated": "2026-03-10",
+    "lastUpdated": "2026-12-28",
     "owner": {
       "name": "Christopher Jordon",
       "preferredTitles": [
@@ -15,7 +15,7 @@
       },
       "contact": {
         "phone": "(702) 695-5288",
-        "email": "cjone4all38@gmail.com"
+        "email": "cj2k0509@icloud.com"
       },
       "workAuthorization": {
         "status": "Authorized to work in the US for any employer",
@@ -23,14 +23,34 @@
       }
     },
     "links_required": [
-      { "label": "GitHub", "url": "https://github.com/Jordon-py" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/christopher-jordon-a369092b3" },
-      { "label": "NFL Prediction Platform (Live)", "url": "https://new-nfl-predict.vercel.app/" },
-      { "label": "NFL Prediction Platform (Repo)", "url": "https://github.com/Jordon-py/NFL_ML_Predictions" },
-      { "label": "CodeArchive / CodeArch (Repo)", "url": "https://github.com/Jordon-py/Code_Arch" },
-      { "label": "Jades Brow Beauty (Live)", "url": "https://jades-brow-beauty-e0eaac26db9f.herokuapp.com"},
-      { "label": "General Assembly Full-Stack Cert (Drive)", "url": "https://drive.google.com/file/d/1MR8d-rT22Cyu5GRtWG4Nxwx397_SZTyz/view" },
-      { "label": "Coursera Python Cert (Verify)", "url": "https://www.coursera.org/account/accomplishments/verify/SZDTBD3C9XGM" }
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Jordon-py"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/christopher-jordon-a369092b3"
+      },
+      {
+        "label": "NFL Prediction Platform (Live)",
+        "url": "https://new-nfl-predict.vercel.app/app"
+      },
+      {
+        "label": "NFL Prediction Platform (Repo)",
+        "url": "https://github.com/Jordon-py/NFL_ML_Predictions"
+      },
+      {
+        "label": "CodeArchive / CodeArch (Repo)",
+        "url": "https://github.com/Jordon-py/CodarchV4"
+      },
+      {
+        "label": "General Assembly Full-Stack Cert (Drive)",
+        "url": "https://drive.google.com/file/d/1MR8d-rT22Cyu5GRtWG4Nxwx397_SZTyz/view"
+      },
+      {
+        "label": "Coursera Python Cert (Verify)",
+        "url": "https://www.coursera.org/account/accomplishments/verify/SZDTBD3C9XGM"
+      }
     ],
     "integrity": {
       "truthfulnessPolicy": [
@@ -40,35 +60,46 @@
       ]
     }
   },
-
-  "activeVariant": "fullstack",
-
+  "activeVariant": "frontend",
   "variants": {
     "frontend": {
-      "headline": "Junior Frontend Developer (React) • React (Vite) • Accessibility-first UI • API-integrated apps",
-      "summary_short": "I’m an early-career full-stack developer who learns fast and proves it by shipping. I build API-first apps with React (Vite) focused on clear UX, accessibility, and maintainable code.",
+      "headline": "React Frontend Developer · JavaScript · Accessible UI",
+      "summary_short": "I build practical React interfaces and connect them to reliable APIs. Explore the deployed projects below, their technical decisions, and the code behind them.",
       "summary_long": "I’m an early-career full-stack developer who learns fast and proves it by shipping. If your team uses a framework, library, or language I haven’t used yet, I’m ready to learn it and get productive quickly. I have solid web fundamentals (HTML/CSS/JavaScript) and I build API-first apps with React (Vite) on the frontend and FastAPI/Express on the backend—focused on clear UX, accessibility, and maintainable code. I’ve deployed full-stack projects and worked through real production issues (CORS, environment variables, API routing) to keep integrations stable.",
-      "skillFocus": ["frontend", "tooling", "backend_basics"]
+      "skillFocus": [
+        "frontend",
+        "tooling",
+        "backend_basics"
+      ]
     },
-
     "fullstack": {
-      "headline": "Junior Full-Stack Developer (React • Node • FastAPI • Python/ML) • Deployed apps • API-first delivery",
-      "summary_short": "I’m an early-career full-stack developer who learns fast and proves it by shipping. I build API-first apps with React (Vite) & FastAPI/Express, focused on clear UX and maintainable code.",
+      "headline": "Full-Stack Developer · React · Python · REST APIs",
+      "summary_short": "I build and deploy full-stack applications using React, Python, FastAPI and REST APIs.",
       "summary_long": "I’m an early-career full-stack developer who learns fast and proves it by shipping. If your team uses a framework, library, or language I haven’t used yet, I’m ready to learn it and get productive quickly. I have solid web fundamentals (HTML/CSS/JavaScript) and I build API-first apps with React (Vite) on the frontend and FastAPI/Express on the backend—focused on clear UX, accessibility, and maintainable code. I’ve deployed full-stack projects and worked through real production issues (CORS, environment variables, API routing) to keep integrations stable.",
-      "skillFocus": ["frontend", "backend", "data_ml", "tooling", "security_basics"]
+      "skillFocus": [
+        "frontend",
+        "backend",
+        "data_ml",
+        "tooling",
+        "security_basics"
+      ]
     }
   },
-
   "basics": {
     "name": "Christopher Jordon",
     "label": "Junior Frontend / Full-Stack Developer",
     "headline": "",
     "profiles": [
-      { "network": "GitHub", "url": "https://github.com/Jordon-py" },
-      { "network": "LinkedIn", "url": "https://www.linkedin.com/in/christopher-jordon-a369092b3" }
+      {
+        "network": "GitHub",
+        "url": "https://github.com/Jordon-py"
+      },
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/christopher-jordon-a369092b3"
+      }
     ]
   },
-
   "ats": {
     "targetTitles": [
       "Junior Frontend Developer",
@@ -79,11 +110,52 @@
       "Full Stack Developer"
     ],
     "keyword_spine": {
-      "frontend": ["React", "JavaScript", "Vite", "HTML", "CSS", "Accessibility", "Responsive Design", "React Router"],
-      "backend": ["Node.js", "Express", "FastAPI", "Python", "REST API", "JSON", "CORS", "Environment Variables"],
-      "data_ml": ["pandas", "NumPy", "scikit-learn", "Regression", "Classification", "ROC AUC", "LogLoss", "Brier Score", "MAE", "RMSE"],
-      "tooling": ["GitHub", "Vercel", "Heroku", "Linux CLI", "Debugging", "Documentation","VSCode", "Netlify"],
-      "security": ["NIST Basics", "Auth Basics"]
+      "frontend": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "HTML",
+        "CSS",
+        "Accessibility",
+        "Responsive Design",
+        "React Router"
+      ],
+      "backend": [
+        "Node.js",
+        "Express",
+        "FastAPI",
+        "Python",
+        "REST API",
+        "JSON",
+        "CORS",
+        "Environment Variables"
+      ],
+      "data_ml": [
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "Regression",
+        "Classification",
+        "ROC AUC",
+        "LogLoss",
+        "Brier Score",
+        "MAE",
+        "RMSE"
+      ],
+      "tooling": [
+        "GitHub",
+        "Vercel",
+        "Heroku",
+        "Linux CLI",
+        "Debugging",
+        "Documentation",
+        "VSCode",
+        "Netlify"
+      ],
+      "security": [
+        "NIST Basics",
+        "Auth Basics"
+      ]
     },
     "section_order": [
       "summary",
@@ -100,7 +172,6 @@
       "project_highlights": ""
     }
   },
-
   "summary": {
     "short": "",
     "long": "",
@@ -110,76 +181,155 @@
       "API-first mindset: consistent contracts, structured responses, and maintainable code organization."
     ]
   },
-
   "skills": {
     "frontend": {
       "label": "Frontend",
       "items": [
-        { "name": "React (Vite)", "level": "Foundation" },
-        { "name": "React Router", "level": "Learning" },
-        { "name": "JavaScript (ES6+)", "level": "Foundation" },
-        { "name": "HTML5", "level": "Foundation" },
-        { "name": "CSS3 (responsive & accessible)", "level": "Foundation" }
+        {
+          "name": "React (Vite)",
+          "level": "Foundation"
+        },
+        {
+          "name": "React Router",
+          "level": "Learning"
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "level": "Foundation"
+        },
+        {
+          "name": "HTML5",
+          "level": "Foundation"
+        },
+        {
+          "name": "CSS3 (responsive & accessible)",
+          "level": "Foundation"
+        }
       ]
     },
     "backend": {
       "label": "Backend",
       "items": [
-        { "name": "Node.js", "level": "Foundation" },
-        { "name": "Express", "level": "Foundation" },
-        { "name": "FastAPI", "level": "Foundation" },
-        { "name": "REST API design", "level": "Strong" },
-        { "name": "Auth basics", "level": "Learning" },
-        { "name": "JSON / schema thinking", "level": "Learning" }
+        {
+          "name": "Node.js",
+          "level": "Foundation"
+        },
+        {
+          "name": "Express",
+          "level": "Foundation"
+        },
+        {
+          "name": "FastAPI",
+          "level": "Foundation"
+        },
+        {
+          "name": "REST API design",
+          "level": "Strong"
+        },
+        {
+          "name": "Auth basics",
+          "level": "Learning"
+        },
+        {
+          "name": "JSON / schema thinking",
+          "level": "Learning"
+        }
       ]
     },
     "data_ml": {
       "label": "Data / ML",
       "items": [
-        { "name": "Python", "level": "Foundation" },
-        { "name": "pandas", "level": "Strong" },
-        { "name": "NumPy", "level": "Learning" },
-        { "name": "scikit-learn", "level": "Learning" },
-        { "name": "Preprocessing pipelines", "level": "Learning" },
-        { "name": "Evaluation (MAE/RMSE, ROC AUC, LogLoss, Brier)", "level": "Learning" }
+        {
+          "name": "Python",
+          "level": "Foundation"
+        },
+        {
+          "name": "pandas",
+          "level": "Strong"
+        },
+        {
+          "name": "NumPy",
+          "level": "Learning"
+        },
+        {
+          "name": "scikit-learn",
+          "level": "Learning"
+        },
+        {
+          "name": "Preprocessing pipelines",
+          "level": "Learning"
+        },
+        {
+          "name": "Evaluation (MAE/RMSE, ROC AUC, LogLoss, Brier)",
+          "level": "Learning"
+        }
       ]
     },
     "tooling": {
       "label": "DevOps / Tools",
       "items": [
-        { "name": "Git / GitHub", "level": "Comfortable" },
-        { "name": "Vercel", "level": "Learning" },
-        { "name": "Heroku", "level": "Comfortable" },
-        { "name": "Linux CLI", "level": "Comfortable" }
+        {
+          "name": "Git / GitHub",
+          "level": "Comfortable"
+        },
+        {
+          "name": "Vercel",
+          "level": "Learning"
+        },
+        {
+          "name": "Heroku",
+          "level": "Comfortable"
+        },
+        {
+          "name": "Linux CLI",
+          "level": "Comfortable"
+        }
       ]
     },
     "security_basics": {
       "label": "Security",
       "items": [
-        { "name": "NIST CSF awareness", "level": "Basic" },
-        { "name": "Secure coding practices", "level": "Learning" }
+        {
+          "name": "NIST CSF awareness",
+          "level": "Basic"
+        },
+        {
+          "name": "Secure coding practices",
+          "level": "Learning"
+        }
       ]
     }
   },
-
   "projects": [
     {
       "name": "NFL Prediction Platform",
       "type": "Full-Stack ML Web App",
-      "dates": { "start": "2025-06", "end": "In Progress" },
-      "stack": ["React (Vite)", "FastAPI", "Python", "scikit-learn"],
+      "dates": {
+        "start": "2025-06",
+        "end": "In Progress"
+      },
+      "stack": [
+        "React (Vite)",
+        "FastAPI",
+        "Python",
+        "scikit-learn"
+      ],
       "screenshot": "/nfl-forecast-studio-2026.png",
       "screenshotAlt": "NFL Prediction Platform premium landing page with 2026 glass styling",
       "links": [
-        { "label": "Live App", "url": "https://new-nfl-predict.vercel.app/" },
-        { "label": "Repository", "url": "https://github.com/Jordon-py/NFL_ML_Predictions" }
+        {
+          "label": "Live app",
+          "url": "https://new-nfl-predict.vercel.app/app"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/Jordon-py/NFL_ML_Predictions"
+        }
       ],
       "impactBullets": [
-        "Redesigned the experience with premium light/dark glass layouts, a protected app shell, and a cleaner landing page so the ML product feels more polished and production ready.",
-        "Built a FastAPI prediction service that loads versioned model bundles (joblib) and returns structured, user-friendly prediction responses consumed by a React frontend.",
-        "Implemented leak-safe, time-aware evaluation and probability calibration; tracked score accuracy (MAE/RMSE) and win probability quality (ROC AUC, Brier).(beginner level but have acheived training some solid models for sports predictions)",
-        "Improved production reliability by debugging and resolving cross-environment deployment issues (CORS configuration, environment variables, and API routing) to keep the React↔API integration stable.",
-        "Enhanced developer experience with consistent API contracts, structured errors, and reproducible dataset/versioning habits to reduce training/inference drift."
+        "Built a React frontend connected to a Python FastAPI service for game predictions.",
+        "Designed responsive matchup interfaces with structured API results and user-friendly score displays.",
+        "Deployed and troubleshot the app across Vercel and Heroku, including API routing and configuration."
       ],
       "evidence": {
         "modelMetrics": [
@@ -191,7 +341,10 @@
           },
           {
             "metric": "Brier Score",
-            "valueRange": [0.12, 0.13],
+            "valueRange": [
+              0.12,
+              0.13
+            ],
             "context": "calibrated probability baseline. What it measures: average squared difference between predicted probabilities and actual outcomes. Think: “If I predicted 70% probability 100 times, how far off were those predictions on average?” Brier = 0.0 → perfect calibration, Brier = 1.0 → worst possible calibration",
             "note": "Lower is better from 0.0 - 1.0; indicates in this case ptediction/probability quality (calibration + accuracy)."
           }
@@ -216,19 +369,27 @@
         "Versioning"
       ]
     },
-
     {
       "name": "CodeArchive (CodeArch)",
       "type": "React SPA — Snippet Workspace",
-      "dates": { "start": "2025-01", "end": "2025-12" },
-      "stack": ["React", "JavaScript", "CSS"],
+      "dates": {
+        "start": "2025-01",
+        "end": "2025-12"
+      },
+      "stack": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
       "links": [
-        { "label": "Repository", "url": "https://github.com/Jordon-py/Code_Arch" }
+        {
+          "label": "Source code",
+          "url": "https://github.com/Jordon-py/CodarchV4"
+        }
       ],
       "impactBullets": [
-        "Built a React single-page app for saving, tagging, versioning, and exporting code snippets for fast reuse.",
-        "Designed import/export flows and a sandbox preview concept so stored snippets are immediately practical, not just archived.",
-        "Focused on clear component structure, readable UI, and accessibility-friendly styling to support real developer workflows."
+        "Built a React snippet workspace for organizing, searching, tagging and reusing code.",
+        "Focused on readable layouts, accessible controls and developer-friendly workflows."
       ],
       "evidence": {
         "productSignals": [
@@ -248,13 +409,15 @@
       ]
     }
   ],
-
   "experience": [
     {
       "company": "General Assembly",
       "location": "Remote",
       "role": "Full-Stack Software Engineering (420+ hrs)",
-      "dates": { "start": "2024", "end": "2025" },
+      "dates": {
+        "start": "2024",
+        "end": "2025"
+      },
       "bullets": [
         "Built and shipped React (Vite) apps with a front-end focus—responsive, accessible UI, clean component structure, routing, and reliable API integration using strong HTML/CSS/JavaScript fundamentals.",
         "Built and consumed REST APIs with FastAPI/Node (Express), using JSON contracts, validation/error handling, and production deployment troubleshooting (Git workflow, CORS, environment variables, API routing) to keep frontend↔backend integrations stable."
@@ -268,7 +431,10 @@
       "company": "Daniel’s Jewelers",
       "location": "Las Vegas, NV",
       "role": "Key Holder & Customer Sales Associate",
-      "dates": { "start": null, "end": null },
+      "dates": {
+        "start": null,
+        "end": null
+      },
       "bullets": [
         "Drove a 7% increase in monthly sales by diagnosing customer needs and recommending tailored solutions.",
         "Managed cash and high-value transactions with 100% accuracy while maintaining policy compliance.",
@@ -285,7 +451,10 @@
       "company": "Amazon Fulfillment Center (ONT2)",
       "location": "CA (ONT2)",
       "role": "Picker / Stow / ICQA & Customer Service Roles",
-      "dates": { "start": null, "end": null },
+      "dates": {
+        "start": null,
+        "end": null
+      },
       "bullets": [
         "Strengthened problem-solving and quality control in a high-velocity environment; communicated clearly across teams under time constraints."
       ],
@@ -294,7 +463,6 @@
       ]
     }
   ],
-
   "education": [
     {
       "institution": "University of Nevada, Las Vegas (UNLV)",
@@ -303,7 +471,6 @@
       "details": "Hands-on work aligned to the NIST Cybersecurity Framework; incident response and threat assessment exercises."
     }
   ],
-
   "certifications": [
     {
       "name": "General Assembly Full-Stack cert",
@@ -316,7 +483,6 @@
       "url": "https://www.coursera.org/account/accomplishments/verify/SZDTBD3C9XGM"
     }
   ],
-
   "ui": {
     "portfolioMapping": {
       "defaultSection": "projects",
@@ -334,22 +500,34 @@
         {
           "id": "proof",
           "title": "Proof Links",
-          "sourcePaths": ["meta.links_required"]
+          "sourcePaths": [
+            "meta.links_required"
+          ]
         },
         {
           "id": "projects",
           "title": "Projects",
-          "sourcePaths": ["projects"]
+          "sourcePaths": [
+            "projects"
+          ]
         },
         {
           "id": "skills",
           "title": "Skills",
-          "sourcePaths": ["skills"]
+          "sourcePaths": [
+            "skills"
+          ]
         }
       ],
       "cards": {
         "projectCard": {
-          "fields": ["name", "type", "stack", "impactBullets", "links"]
+          "fields": [
+            "name",
+            "type",
+            "stack",
+            "impactBullets",
+            "links"
+          ]
         }
       }
     }
