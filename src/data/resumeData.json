@@ -41,7 +41,7 @@
       },
       {
         "label": "CodeArchive / CodeArch (Repo)",
-        "url": "https://github.com/Jordon-py/CodeArch"
+        "url": "https://github.com/Jordon-py/Code_Arch"
       },
       {
         "label": "General Assembly Full-Stack Cert (Drive)",
@@ -378,7 +378,7 @@
       },
       "stack": [
         "React",
-        "JavaScript",
+        "TypeScript",
         "CSS"
       ],
       "links": [
@@ -388,7 +388,7 @@
         },
         {
           "label": "Source code",
-          "url": "https://github.com/Jordon-py/CodeArch"
+          "url": "https://github.com/Jordon-py/Code_Arch"
         }
       ],
       "impactBullets": [
@@ -398,15 +398,15 @@
       "evidence": {
         "productSignals": [
           {
-            "claim": "Low-friction snippet reuse via search + export",
-            "note": "Backed by repo features and UI flow design (import/export/preview)."
+            "claim": "Low-friction snippet reuse via search and organization",
+            "note": "The linked implementation supports searching snippet titles, code, languages, descriptions and tags."
           }
         ]
       },
       "atsKeywords": [
         "React",
         "SPA",
-        "JavaScript",
+        "Search UX",
         "Accessibility",
         "UX",
         "Component Design"
