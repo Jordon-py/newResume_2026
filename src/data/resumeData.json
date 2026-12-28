@@ -41,7 +41,7 @@
       },
       {
         "label": "CodeArchive / CodeArch (Repo)",
-        "url": "https://github.com/Jordon-py/CodarchV4"
+        "url": "https://github.com/Jordon-py/CodeArch"
       },
       {
         "label": "General Assembly Full-Stack Cert (Drive)",
@@ -383,8 +383,12 @@
       ],
       "links": [
         {
+          "label": "Live app",
+          "url": "https://codearch-blue.vercel.app/"
+        },
+        {
           "label": "Source code",
-          "url": "https://github.com/Jordon-py/CodarchV4"
+          "url": "https://github.com/Jordon-py/CodeArch"
         }
       ],
       "impactBullets": [
